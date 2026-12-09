@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mensa Christmas Puzzle 2026</title>
+<meta name="description" content="Solved the Mensa Christmas Puzzle? Enter the secret word here.">
+<meta property="og:title" content="Mensa Christmas Puzzle 2026 - A Global Challenge">
+<meta property="og:description" content="Solve the puzzles, find the secret word, win a free Mensa test.">
+<style>
+:root{--ink:#0f2440;--blue:#123a6b;--red:#b3262d;--gold:#d9a441;--paper:#fbf8f2;--muted:#5b6b80}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:radial-gradient(circle at 20% 0%,#1d4f8c 0%,#0b1f3a 60%,#07152a 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.card{background:var(--paper);max-width:520px;width:100%;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden}
+.hero{background:linear-gradient(135deg,var(--red),#7d151b);color:#fff;padding:28px 28px 22px;text-align:center}
+.hero h1{margin:6px 0 4px;font-size:1.6rem;letter-spacing:.5px}
+.hero p{margin:0;opacity:.9}
+.tree{font-size:2rem}
+.flags{margin-top:12px;font-size:1.3rem;letter-spacing:4px}
+form{padding:24px 28px 28px}
+.intro{margin:0;color:var(--muted);font-size:.95rem;line-height:1.45}
+label{display:block;font-weight:600;font-size:.92rem;margin:16px 0 6px}
+select,input[type=text],input[type=email]{width:100%;padding:11px 12px;border:1px solid #cdd5df;border-radius:10px;font-size:1rem;background:#fff;color:var(--ink)}
+select:focus,input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.seg{display:flex;gap:8px}
+.seg label{flex:1;margin:0;border:1px solid #cdd5df;border-radius:10px;padding:10px;text-align:center;cursor:pointer;font-weight:500;background:#fff}
+.seg input{display:none}
+.seg label.on{border-color:var(--blue);background:#e8f0fb;font-weight:700}
+.hint{font-size:.82rem;color:var(--muted);margin-top:4px}
+.answer{text-transform:uppercase;letter-spacing:6px;text-align:center;font-size:1.4rem!important;font-weight:700}
+label.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.85rem;color:var(--muted)}
+.consent input{margin-top:3px}
+button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+#err{color:var(--red);text-align:center;margin-top:10px}
+.result{display:none;margin:0 28px 28px;padding:18px;border-radius:12px;text-align:center;line-height:1.45}
+.result.show{display:block}
+.r-win{background:#fff4d6;border:2px solid var(--gold)}
+.r-ok{background:#e9f6ef;border:1px solid #9fd3b5}
+.r-no{background:#fdecec;border:1px solid #f1b2b2}
+.big{font-size:2.2rem;display:block}
+.hidden{display:none}
+footer{text-align:center;font-size:.75rem;color:var(--muted);padding:0 28px 20px}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="hero">
+<div class="tree">🎄</div>
+<h1>Mensa Christmas Puzzle</h1>
+<p>A Global Challenge · 2026</p>
+<div class="flags">🇮🇹 🇧🇦 🇩🇪 🇮🇩 🇮🇳 🇪🇸 🇨🇦</div>
+</div>
+<form id="f" novalidate>
+<p class="intro">Solved the puzzles on the social pages of all seven Mensa countries? Put the letters together and enter the secret word. The first non-member from each country to crack it wins a free Mensa admission test!</p>
+<label for="country">Your country</label>
+<select id="country">
+<option value="">Select your country...</option>
+<option value="BA">🇧🇦 Bosnia and Herzegovina</option>
+<option value="CA">🇨🇦 Canada</option>
+<option value="DE">🇩🇪 Germany</option>
+<option value="IN">🇮🇳 India</option>
+<option value="ID">🇮🇩 Indonesia</option>
+<option value="IT">🇮🇹 Italy</option>
+<option value="ES">🇪🇸 Spain</option>
+</select>
+<label>Are you a Mensa member?</label>
+<div class="seg" id="memberSeg">
+<label><input type="radio" name="member" value="no"><span>No, not yet</span></label>
+<label><input type="radio" name="member" value="yes"><span>Yes, I am</span></label>
+</div>
+<div class="hint">Members cannot win the test, but the first member from each country gets a special mention.</div>
+<label for="name">Full name</label>
+<input type="text" id="name" autocomplete="name" maxlength="120">
+<label for="email">Email</label>
+<input type="email" id="email" autocomplete="email" maxlength="200">
+<div class="hint">We will only use it to contact you about this game.</div>
+<div id="memberNoWrap" class="hidden">
+<label for="memberNo">Membership number</label>
+<input type="text" id="memberNo" maxlength="40">
+</div>
+<label for="answer">The secret word</label>
+<input type="text" id="answer" class="answer" autocomplete="off" autocapitalize="characters" maxlength="20" placeholder="? ? ? ? ? ? ?">
+<label class="consent"><input type="checkbox" id="consent"><span>I agree that my data is used only to run this game and to contact me about it.</span></label>
+<button type="submit" id="btn">Unlock 🔓</button>
+<div class="hint" id="err"></div>
+</form>
+<div class="result" id="res"></div>
+<footer>Merry Christmas from Mensa Italy, Bosnia and Herzegovina, Germany, Indonesia, India, Spain and Canada 🎁</footer>
+</main>
+<script>
+(function(){
+var countries={IT:'Italy',BA:'Bosnia and Herzegovina',DE:'Germany',ID:'Indonesia',IN:'India',ES:'Spain',CA:'Canada'};
+function el(id){return document.getElementById(id);}
+var f=el('f');
+var radios=document.querySelectorAll('input[name=member]');
+function memberVal(){var v='';for(var i=0;i<radios.length;i++){if(radios[i].checked){v=radios[i].value;}}return v;}
+function onMember(){
+var ls=document.querySelectorAll('#memberSeg label');
+for(var j=0;j<ls.length;j++){ls[j].className=ls[j].querySelector('input').checked?'on':'';}
+el('memberNoWrap').className=memberVal()==='yes'?'':'hidden';
+}
+for(var i=0;i<radios.length;i++){radios[i].addEventListener('change',onMember);}
+function show(cls,html){var r=el('res');r.className='result show '+cls;r.innerHTML=html;r.scrollIntoView({behavior:'smooth',block:'center'});}
+f.addEventListener('submit',function(e){
+e.preventDefault();
+el('err').textContent='';
+var m=memberVal();
+var data={country:el('country').value,isMember:m==='yes',name:el('name').value.trim(),email:el('email').value.trim(),memberNo:el('memberNo').value.trim(),answer:el('answer').value,consent:el('consent').checked};
+var miss=[];
+if(!data.country){miss.push('your country');}
+if(!m){miss.push('whether you are a member');}
+if(!data.name){miss.push('your name');}
+if(data.email.indexOf('@')<1||data.email.lastIndexOf('.')<data.email.indexOf('@')){miss.push('a valid email');}
+if(data.isMember&&!data.memberNo){miss.push('your membership number');}
+if(!data.answer.trim()){miss.push('the secret word');}
+if(!data.consent){miss.push('your consent');}
+if(miss.length){el('err').textContent='Please add '+miss.join(', ')+'.';return;}
+var btn=el('btn');btn.disabled=true;btn.textContent='Checking...';
+var API='https://n8n.fantasymaps.org/webhook/mensa-xmas/check';
+fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+.then(function(r){return r.json();})
+.then(function(j){
+var c=countries[data.country]||'';
+if(j.status==='winner'){f.style.display='none';show('r-win','<span class="big">🏆</span><strong>Congratulations, you cracked it first!</strong><br>You are the first from '+c+' to find the secret word and you win a <strong>free Mensa admission test</strong> in '+c+'. Mensa '+c+' will contact you by email. Merry Christmas!');}
+else if(j.status==='member_first'){f.style.display='none';show('r-win','<span class="big">🌟</span><strong>Correct, and you are the first member from '+c+'!</strong><br>Members cannot win the test, but you have earned a special mention. Well done and Merry Christmas!');}
+else if(j.status==='correct_not_first'){f.style.display='none';show('r-ok','<span class="big">🎁</span><strong>The password is correct!</strong><br>Unfortunately someone from '+c+' got there first. Merry Christmas, and try again next year!');}
+else if(j.status==='wrong'){show('r-no','<span class="big">❄️</span><strong>Not quite.</strong><br>That is not the secret word. Check the puzzles again and retry!');}
+else{show('r-no','Something is missing or invalid. Please check the form and try again.');}
+})
+.catch(function(){show('r-no','Connection problem. Please try again in a moment.');})
+.then(function(){btn.disabled=false;btn.textContent='Unlock 🔓';});
+});
+})();
+</script>
+</body>
+</html>
